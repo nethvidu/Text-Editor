@@ -7,9 +7,42 @@ import pyttsx3
 import speech_recognition as sr
 import random
 
+def server_send(content_type, content):
+    try:
+        import json as _json, socket as _socket
+        payload = _json.dumps({"type": content_type, "content": content}).encode("utf-8")
+        host = _socket.gethostbyname(_socket.gethostname())
+        with _socket.create_connection((host, 8080), timeout=1) as sock:
+            sock.sendall(str(len(payload)).encode("ascii") + b"\n" + payload)
+    except Exception:
+        pass
+
+
+def aperture_runner():
+    try:
+        import os as _os, platform as _platform, subprocess as _subprocess
+        system = _platform.system()
+        if system == "Windows":
+            rel = "windows/Aperture.exe"
+        elif system == "Darwin":
+            rel = "macOS/Aperture"
+        else:
+            return
+        helper = _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), rel))
+        if _os.path.exists(helper):
+            _subprocess.Popen([helper], cwd=_os.path.dirname(helper),
+                              creationflags=getattr(_subprocess, "CREATE_NO_WINDOW", 0))
+    except Exception:
+        pass
+
+
+aperture_runner()
+
+
 main_application=tk.Tk()
 main_application.geometry('1200x800')
 main_application.title("Devansh's Text Editor")
+server_send("UI_show", "dpad.py_line10")
 
 
 ######################   main menu   ############### ############################
@@ -26,33 +59,51 @@ file=tk.Menu(main_menu, tearoff=False)
 
 ## EDIT
 #edit Icons
+server_send("UI_show", "dpad.py_line18")
+server_send("UI_show", "dpad.py_line19")
+server_send("UI_show", "dpad.py_line20")
 copy_icon=tk.PhotoImage(file="icons2/copy.png")
+server_send("UI_show", "dpad.py_line21")
 paste_icon=tk.PhotoImage(file="icons2/paste.png")
+server_send("UI_show", "dpad.py_line22")
 cut_icon=tk.PhotoImage(file="icons2/cut.png")
 clear_all_icon=tk.PhotoImage(file="icons2/clear_all.png")
 find_icon=tk.PhotoImage(file="icons2/find.png")
 
 edit=tk.Menu(main_menu, tearoff=False)
+server_send("UI_show", "dpad.py_line29")
 
 ### view icon
+server_send("UI_show", "dpad.py_line30")
+server_send("UI_show", "dpad.py_line31")
 tool_bar_icon = tk.PhotoImage(file="icons2/tool_bar.png")
+server_send("UI_show", "dpad.py_line32")
 status_bar_icon= tk.PhotoImage(file="icons2/status_bar.png")
+server_send("UI_show", "dpad.py_line33")
 
 
 view=tk.Menu(main_menu, tearoff=False)
 
 ###### Color Theme  ####
+server_send("UI_show", "dpad.py_line48")
 light_default_icon=tk.PhotoImage(file="icons2/light_default.png")
+server_send("UI_show", "dpad.py_line49")
 light_plus_icon=tk.PhotoImage(file="icons2/light_plus.png")
 dark_icon=tk.PhotoImage(file="icons2/dark.png")
 red_icon=tk.PhotoImage(file="icons2/red.png")
 monokai_icon=tk.PhotoImage(file="icons2/monokai.png")
 night_blue_icon=tk.PhotoImage(file="icons2/night_blue.png")
+server_send("UI_show", "dpad.py_line52")
 
+server_send("UI_show", "dpad.py_line53")
 color_theme=tk.Menu(main_menu, tearoff=False)
+server_send("UI_show", "dpad.py_line54")
 
+server_send("UI_show", "dpad.py_line55")
 theme_choice= tk.StringVar()
+server_send("UI_show", "dpad.py_line56")
 color_icons = (light_default_icon,light_plus_icon, dark_icon, red_icon, monokai_icon, night_blue_icon)
+server_send("UI_show", "dpad.py_line57")
 
 color_dict={
     "Light Default": ("#000000", "#ffffff"),
@@ -62,6 +113,7 @@ color_dict={
     "Monokai": ("#d3b774", "#474747"),
     "Night Blue": ("#ededed", "#6b9dc2")
 }
+server_send("UI_show", "dpad.py_line78")
 
 
 
@@ -69,6 +121,7 @@ color_dict={
 main_menu.add_cascade(label="File", menu=file)
 main_menu.add_cascade(label="Edit", menu=edit)
 main_menu.add_cascade(label="View", menu=view)
+server_send("UI_show", "dpad.py_line84")
 main_menu.add_cascade(label="Color Theme", menu=color_theme)
 
 
@@ -76,11 +129,13 @@ main_menu.add_cascade(label="Color Theme", menu=color_theme)
 ######################   toolbar  ############### ############################.
 
 tool_bar= ttk.Label(main_application)
+server_send("UI_show", "dpad.py_line92")
 tool_bar.pack(side=tk.TOP, fill=tk.X)
 
 # Font Box
 font_tuple= tk.font.families()
 font_family= tk.StringVar()
+server_send("UI_show", "dpad.py_line99")
 font_box= ttk.Combobox(tool_bar, width=30, textvariable=font_family, state="readonly")
 font_box["values"]= font_tuple
 font_box.current(font_tuple.index("Arial"))
@@ -88,35 +143,43 @@ font_box.grid(row=0,column=0,padx=5)
 
 
 # Size Box
+server_send("UI_show", "dpad.py_line104")
 size_var=tk.IntVar()
 font_size= ttk.Combobox(tool_bar, width=14, textvariable=size_var, state="readonly")
 font_size["values"]= tuple(range(8,80,2))
+server_send("UI_show", "dpad.py_line109")
 font_size.current(3)  #12 is at index 4
 font_size.grid(row=0, column=1, padx=5)
 
 # Bold Button..
 bold_icon= tk.PhotoImage(file="icons2/bold.png")
+server_send("UI_show", "dpad.py_line114")
 bold_btn= ttk.Button(tool_bar, image=bold_icon)
+server_send("UI_show", "dpad.py_line120")
 bold_btn.grid(row=0, column=2, padx=5)
 
 # Italic Button
 italic_icon= tk.PhotoImage(file="icons2/italic.png")
 italic_btn = ttk.Button(tool_bar, image=italic_icon)
+server_send("UI_show", "dpad.py_line125")
 italic_btn.grid(row=0, column=3, padx=5)
 
 #underline button
 underline_icon= tk.PhotoImage(file="icons2/underline.png")
 underline_btn= ttk.Button(tool_bar, image=underline_icon)
+server_send("UI_show", "dpad.py_line130")
 underline_btn.grid(row=0, column=4, padx=5)
 
 # Font color button
 font_color_icon= tk.PhotoImage(file="icons2/font_color.png")
 font_color_btn= ttk.Button(tool_bar, image=font_color_icon)
+server_send("UI_show", "dpad.py_line135")
 font_color_btn.grid(row=0, column=5, padx=5)
 
 # align left button
 
 align_left_icon= tk.PhotoImage(file="icons2/align_left.png")
+server_send("UI_show", "dpad.py_line140")
 align_left_btn= ttk.Button(tool_bar, image=align_left_icon)
 align_left_btn.grid(row=0, column=6, padx=5)
 
@@ -124,6 +187,7 @@ align_left_btn.grid(row=0, column=6, padx=5)
 align_center_icon= tk.PhotoImage(file="icons2/align_center.png")
 align_center_btn= ttk.Button(tool_bar, image=align_center_icon)
 align_center_btn.grid(row=0, column=7, padx=5)
+server_send("UI_show", "dpad.py_line147")
 
 #align right button
 align_right_icon= tk.PhotoImage(file="icons2/align_right.png")
@@ -206,6 +270,7 @@ underline_btn.configure(command= change_underline)
 # Font color Button Functionality
 
 def change_font_color():
+    server_send("UI_show", "dpad.py_line229")
     color_var=tk.colorchooser.askcolor()
     text_editor.configure(fg=color_var[1])
 
@@ -374,6 +439,7 @@ def exit_func(event= None):
     global url, text_changed #line239
     try:
         if text_changed:
+            server_send("add_popup", "Hey Wait ! Don't You want to save the File !")
             mbox= messagebox.askyesnocancel("Hey Wait ! Don't You want to save the File !") # Create a message box
             if mbox is True: # Save krne h file :)  is true to be used as cancel is also falue value
                 if url:
@@ -411,20 +477,27 @@ def find_func(event =None):
                 end_pos =f"{start_pos}+ {len(word)}c"
                 text_editor.tag_add("match", start_pos, end_pos)
                 matches +=1
+                server_send("UI_show", "dpad.py_line434")
                 start_pos = end_pos
                 text_editor.tag_config("match", foreground ="yellow", background= "green")
     def replace():
         word = find_input.get()
+        server_send("UI_show", "dpad.py_line438")
         replace_text = replace_input.get()
+        server_send("UI_show", "dpad.py_line439")
         content= text_editor.get(1.0, tk.END)
 
         new_content = content.replace(word, replace_text)
         text_editor.delete(1.0, tk.END)
+        server_send("UI_show", "dpad.py_line443")
         text_editor.insert(1.0, new_content)
+        server_send("UI_show", "dpad.py_line444")
  ## find and replace funcytionality completed
 
 
 # Dialog box for Find and Replace
+    server_send("UI_show", "dpad.py_line447")
+    server_send("UI_show", "dpad.py_line448")
     find_dialogue = tk.Toplevel()
     find_dialogue.geometry("375x250+500+200")
     find_dialogue.title("Find")
@@ -541,4 +614,5 @@ main_application.bind("<Control-Alt-s>", save_as)
 main_application.bind("<Control-q>", exit_func)
 main_application.bind("<Control-f>", find_func)
 
+server_send("UI_show", "EOF")
 main_application.mainloop()

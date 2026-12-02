@@ -1,0 +1,462 @@
+{
+  "dpad.py_line10": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Devansh's Text Editor",
+    "UItype": "window",
+    "shown": false
+  },
+  "dpad.py_line18": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "New",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line19": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Open",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line20": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Save",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line21": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Save As",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line22": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Exit",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line29": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Copy",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line30": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Paste",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line31": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Cut",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line32": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Clear All",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line33": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Find",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line48": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Tool Bar",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line49": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Status Bar",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line52": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Light Default",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line53": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Light Plus",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line54": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Dark",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line55": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Red",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line56": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Monokai",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line57": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Night Blue",
+    "UItype": "menu item",
+    "shown": false
+  },
+  "dpad.py_line78": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Toolbar",
+    "UItype": "toolbar",
+    "shown": false
+  },
+  "dpad.py_line84": {
+    "x": null,
+    "y": null,
+    "width": 30,
+    "height": null,
+    "description": "Font Family",
+    "UItype": "combobox",
+    "shown": false
+  },
+  "dpad.py_line92": {
+    "x": null,
+    "y": null,
+    "width": 14,
+    "height": null,
+    "description": "Font Size",
+    "UItype": "combobox",
+    "shown": false
+  },
+  "dpad.py_line99": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Bold",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line104": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Italic",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line109": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Underline",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line114": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Font Color",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line120": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Align Left",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line125": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Align Center",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line130": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Align Right",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line135": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Read Text",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line140": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Speech to Text",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line147": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Text Editor",
+    "UItype": "text area",
+    "shown": false
+  },
+  "dpad.py_line229": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Status Bar",
+    "UItype": "status bar",
+    "shown": false
+  },
+  "dpad.py_line428": {
+    "x": 500,
+    "y": 200,
+    "width": 375,
+    "height": 250,
+    "description": "Find",
+    "UItype": "dialog",
+    "shown": false
+  },
+  "dpad.py_line434": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Find/ Replace",
+    "UItype": "frame",
+    "shown": false
+  },
+  "dpad.py_line438": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Find :",
+    "UItype": "label",
+    "shown": false
+  },
+  "dpad.py_line439": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Replace :",
+    "UItype": "label",
+    "shown": false
+  },
+  "dpad.py_line443": {
+    "x": null,
+    "y": null,
+    "width": 30,
+    "height": null,
+    "description": "Find",
+    "UItype": "entry",
+    "shown": false
+  },
+  "dpad.py_line444": {
+    "x": null,
+    "y": null,
+    "width": 30,
+    "height": null,
+    "description": "Replace",
+    "UItype": "entry",
+    "shown": false
+  },
+  "dpad.py_line447": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Find",
+    "UItype": "button",
+    "shown": false
+  },
+  "dpad.py_line448": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Replace",
+    "UItype": "button",
+    "shown": false
+  },
+  "text-to-speech.py_line12": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Main application window",
+    "UItype": "window",
+    "shown": false
+  },
+  "text-to-speech.py_line13": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": 150,
+    "description": "Top frame with background color LightBlue1",
+    "UItype": "frame",
+    "shown": false
+  },
+  "text-to-speech.py_line18": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": 750,
+    "description": "Bottom frame with background color lightgreen",
+    "UItype": "frame",
+    "shown": false
+  },
+  "text-to-speech.py_line22": {
+    "x": 180,
+    "y": 70,
+    "width": null,
+    "height": null,
+    "description": "Label with text 'Text to Speech'",
+    "UItype": "label",
+    "shown": false
+  },
+  "text-to-speech.py_line26": {
+    "x": 130,
+    "y": 52,
+    "width": 45,
+    "height": null,
+    "description": "Entry widget for text input",
+    "UItype": "entry",
+    "shown": false
+  },
+  "text-to-speech.py_line41": {
+    "x": 250,
+    "y": 130,
+    "width": 15,
+    "height": null,
+    "description": "Button with text 'SUBMIT'",
+    "UItype": "button",
+    "shown": false
+  },
+  "TTS.py_line16": {
+    "x": null,
+    "y": null,
+    "width": 225,
+    "height": 105,
+    "description": "Text to Speech",
+    "UItype": "window",
+    "shown": false
+  },
+  "TTS.py_line23": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Enter your Text here : ",
+    "UItype": "label",
+    "shown": false
+  },
+  "TTS.py_line25": {
+    "x": null,
+    "y": null,
+    "width": 30,
+    "height": null,
+    "description": "",
+    "UItype": "entry",
+    "shown": false
+  },
+  "TTS.py_line27": {
+    "x": null,
+    "y": null,
+    "width": null,
+    "height": null,
+    "description": "Speak",
+    "UItype": "button",
+    "shown": false
+  },
+  "_type_b_count": 3
+}
