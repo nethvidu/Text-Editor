@@ -8,6 +8,17 @@ from tkinter import *
 from gtts import gTTS 
  
 import os 
+
+def server_send(content_type, content):
+    try:
+        import json as _json, socket as _socket
+        payload = _json.dumps({"type": content_type, "content": content}).encode("utf-8")
+        host = _socket.gethostbyname(_socket.gethostname())
+        with _socket.create_connection((host, 8080), timeout=1) as sock:
+            sock.sendall(str(len(payload)).encode("ascii") + b"\n" + payload)
+    except Exception:
+        pass
+
 root = Tk() 
 
 frame1 = Frame(root, bg = "LightBlue1",  height = "150") 
@@ -47,4 +58,5 @@ root.title("text_to_speech_convertor")
 
 root.geometry("650x550+350+200") 
 
+server_send("UI_show", "EOF")
 root.mainloop()
